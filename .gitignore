@@ -1,0 +1,19 @@
+# Byte-compiled files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+
+# Reports / generated exports
+reports/*.csv
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
+*.log
